@@ -31,7 +31,7 @@
     ".next/types/**/*.ts",
     "**/*.ts",
     "**/*.tsx"
-  ],
+, "src/app/(center)/gtb-nagar-ghaziabad/page.jsx"  ],
   "exclude": [
     "node_modules"
   ]
