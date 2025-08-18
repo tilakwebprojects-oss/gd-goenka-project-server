@@ -1,0 +1,50 @@
+.explore-course-three {
+    .course-item {
+        position: relative;
+        z-index: 1;
+
+        &::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            margin-block: auto;
+            background: linear-gradient(0deg,rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.4) 50%);
+            padding: 10px;
+            z-index: 0;
+        }
+        .course-item__thumb{
+            max-height: 533px;
+            min-height: 533px;
+            height: 100%;
+        }
+        .course-badge{
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            background-color: var(--highlight-600);
+            color: #fff;
+            padding: 10px 20px;
+            z-index: 2;
+            width: 100%;
+        }
+    }
+
+    .course-item__content {
+        position: absolute;
+        left: 0;
+        bottom: 0%;
+        width: 100%;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        align-items: start;
+        height: 100%;
+        padding: 20px;
+        padding-bottom: 40px;
+    }
+}

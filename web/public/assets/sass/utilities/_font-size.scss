@@ -1,0 +1,55 @@
+/* Font Size Class Start */
+.text {
+    &-inherit {
+        font-size: inherit;
+    }
+}
+
+@each $property, $value in $font-sizes {
+    .text-#{$property} {
+      font-size: $value !important;
+    }
+}  
+
+@each $property, $value in $spaces {
+    .text-#{$property} {
+      font-size: $value !important;
+    }
+}  
+/* Font Size Class End */
+
+
+
+/* Font Size Utilities---------------------------------------  */
+.fs {
+  &-inherit {
+    font-size: inherit;
+  }
+}
+
+// Generate font size classes using semantic sizes
+@each $size, $value in $font_sizes {
+  .fs-#{$size} {
+    font-size: $value !important;
+  }
+}
+
+// Define breakpoints
+$breakpoints: (
+  "sm": 576px,   // Mobile (landscape)
+  "md": 768px,   // Tablet
+  "lg": 992px,   // Laptop
+  "xl": 1282px,  // Desktop
+  "xxl": 1400px  // Large screens
+);
+
+// Generate responsive variants
+@each $bp-name, $bp-value in $breakpoints {
+  @media (min-width: $bp-value) {
+    @each $size, $value in $font_sizes {
+      .#{$bp-name}\:fs-#{$size} {
+        font-size: $value !important;
+      }
+    }
+  }
+}
