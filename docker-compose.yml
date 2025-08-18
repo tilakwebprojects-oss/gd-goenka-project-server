@@ -1,0 +1,40 @@
+services:
+  api:
+    container_name: api_art-289-gd-goenka-website
+    build: ./api/
+    restart: always
+    ports:
+      - "8515:5589"
+    cpus: "1"
+    mem_limit: "800m"
+  admin:
+    container_name: admin_art-289-gd-goenka-website
+    build: ./admin/
+    restart: always
+    ports:
+      - "8516:80"
+    cpus: "1"
+    mem_limit: "512m"
+  web:
+    container_name: web_art-289-gd-goenka-website_ecr
+    build: ./web/
+    pull_policy: always
+    restart: always
+    ports:
+      - "8517:3000"
+    cpus: "1"
+    mem_limit: "800m"
+
+  mongodb:
+    image: mongo:5.0.9
+    restart: always
+    container_name: mongodb509
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: mongoadmin
+      MONGO_INITDB_ROOT_PASSWORD: ZGJhcnJhbXRvbjdtb25nbwo
+    volumes:
+      - ~/mongodb:/data/db
+    ports:
+      - 22018:27017
+    cpus: "0.25"
+    mem_limit: "512m"

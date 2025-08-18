@@ -1,0 +1,31 @@
+{
+  "files": {
+    "main.css": "/static/css/main.e99bf49f.css",
+    "main.js": "/static/js/main.d0ca5b83.js",
+    "static/js/846.18d60e69.chunk.js": "/static/js/846.18d60e69.chunk.js",
+    "static/js/690.334c09d3.chunk.js": "/static/js/690.334c09d3.chunk.js",
+    "static/js/787.3ce4cc4d.chunk.js": "/static/js/787.3ce4cc4d.chunk.js",
+    "static/js/703.fde8112d.chunk.js": "/static/js/703.fde8112d.chunk.js",
+    "static/js/513.12699b95.chunk.js": "/static/js/513.12699b95.chunk.js",
+    "static/js/912.76e77d94.chunk.js": "/static/js/912.76e77d94.chunk.js",
+    "static/js/68.f9fad993.chunk.js": "/static/js/68.f9fad993.chunk.js",
+    "static/media/logo.png": "/static/media/logo.e854db7bd07620237c63.png",
+    "static/media/ger-icon.png": "/static/media/ger-icon.7d95129dbdaac5ddab45.png",
+    "static/media/tire.png": "/static/media/tire.69a287c5763dd1673693.png",
+    "static/media/logo.svg": "/static/media/logo.c4286ae05ee942b78f01.svg",
+    "index.html": "/index.html",
+    "main.e99bf49f.css.map": "/static/css/main.e99bf49f.css.map",
+    "main.d0ca5b83.js.map": "/static/js/main.d0ca5b83.js.map",
+    "846.18d60e69.chunk.js.map": "/static/js/846.18d60e69.chunk.js.map",
+    "690.334c09d3.chunk.js.map": "/static/js/690.334c09d3.chunk.js.map",
+    "787.3ce4cc4d.chunk.js.map": "/static/js/787.3ce4cc4d.chunk.js.map",
+    "703.fde8112d.chunk.js.map": "/static/js/703.fde8112d.chunk.js.map",
+    "513.12699b95.chunk.js.map": "/static/js/513.12699b95.chunk.js.map",
+    "912.76e77d94.chunk.js.map": "/static/js/912.76e77d94.chunk.js.map",
+    "68.f9fad993.chunk.js.map": "/static/js/68.f9fad993.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e99bf49f.css",
+    "static/js/main.d0ca5b83.js"
+  ]
+}
